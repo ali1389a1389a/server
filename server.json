@@ -1,0 +1,16 @@
+{
+  "ads": [
+    {
+      "id": 1,
+      "title": "تبلیغ اول",
+      "image_url": "https://example.com/ad1.png",
+      "link": "https://example.com/page1"
+    },
+    {
+      "id": 2,
+      "title": "تبلیغ دوم",
+      "image_url": "https://example.com/ad2.png",
+      "link": "https://example.com/page2"
+    }
+  ]
+}
